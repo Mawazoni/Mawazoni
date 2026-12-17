@@ -5,7 +5,7 @@
 
 ### Biography
 
-As a linguist and a scholar of classical Swahili poetry and manuscript studies, I conduct research throughout East Africa, combining editorial work on Swahili literature with interdisciplinary methodologies. My expertise spans linguistics, computer science, and humanities, underpinned by proficiency in Ancient Greek, Arabic, and Swahili. I maintain active engagement with computational advances.
+As a linguist and a scholar of classical Swahili poetry and manuscript studies, I conduct research throughout East Africa, combining editorial work on Swahili literature with interdisciplinary methodologies. My expertise spans linguistics, computer science, and humanities, underpinned by a multilingual background, notably in Swahili. I maintain active engagement with computational advances.
 
 My alias, *Mawazoni*, is a Swahili term meaning *'in the thoughts'* or even *'lost in the thoughts'*, which serves to distinguish my academic and technical profile from that of my homonym, the filmmaker.
 
