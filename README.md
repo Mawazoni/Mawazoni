@@ -11,7 +11,10 @@ My alias, *Mawazoni*, is a Swahili term meaning *'in the thoughts'* or even *'lo
 
 **📌 Featured Work**
 
-If you're here for code, my main open contribution is the **[NooJ Kiswahili Module](https://github.com/Mawazoni/KiswahiliModuleNooJ)** — a morphological grammar and 45,000-entry dictionary for computational analysis of Standard Swahili, freely distributed under CC BY-NC-SA 3.0.
+If you're here for code, my main open contributions are:
+
+- **[Ushairi](https://github.com/Mawazoni/Ushairi)** (2026) — Python scripts using Praat (via Parselmouth) to reproduce the 34 acoustic figures of *The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry* ([doi.org/10.5281/zenodo.21720211](https://doi.org/10.5281/zenodo.21720211)). Self-contained repository with recordings, scripts, and reference figures.
+- **[NooJ Kiswahili Module](https://github.com/Mawazoni/KiswahiliModuleNooJ)** (2017–2018) — A morphological grammar and 45,000-entry dictionary for computational analysis of Standard Swahili, freely distributed under CC BY-NC-SA 3.0.
 
 ---
 
